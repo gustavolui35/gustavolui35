@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**gustavolui35/gustavolui35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Gustavo
 
-Here are some ideas to get you started:
+💼 Atualmente trabalho fora da área de tecnologia
+💻 Estou em transição para a área de desenvolvimento
+📚 Estudando Python e lógica de programação
+🚀 Buscando evoluir e construir projetos próprios
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Tecnologias que estou aprendendo:
+
+Python
+Lógica de programação
+
+📈 Objetivo:
+Entrar na área de tecnologia como desenvolvedor e crescer profissionalmente.
